@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+int main()
+{
+    int n;
+    char str[20];
+    printf(enter the string:) ;
+    scanf("%d", &n);
+
+    sprintf(str, "%d", n);
+
+    printf("%s", string) ;
+}
